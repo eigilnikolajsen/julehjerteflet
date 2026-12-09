@@ -13,7 +13,7 @@ export default defineRailway(() => {
 		sizeMB: 5000,
 	});
 	const julehjerteflet = service("julehjerteflet", {
-		source: github("eigilnikolajsen/julehjerte", { branch: "main", checkSuites: false }),
+		source: github("eigilnikolajsen/julehjerteflet", { branch: "main", checkSuites: false }),
 		build: { buildCommand: "vpr build", buildEnvironment: "V3", builder: "RAILPACK" },
 		start: "./node_modules/.bin/varlock run -- ./node_modules/.bin/bun apps/server/src/server.ts",
 		replicas: { "europe-west4-drams3a": 1 },
@@ -27,7 +27,7 @@ export default defineRailway(() => {
 		},
 	});
 
-	return project("Julehjerter", {
+	return project("Julehjerteflet", {
 		resources: [postgresDatabase, julehjerteflet, postgresVolumeAdG1],
 	});
 });
