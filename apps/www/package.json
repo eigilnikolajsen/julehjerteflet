@@ -15,7 +15,7 @@
 		"@solid-primitives/favicon": "1.0.0",
 		"@solid-primitives/storage": "5.0.1",
 		"@solidjs/web": "2.0.4",
-		"@tabler/icons": "3.55.0",
+		"@tabler/icons": "3.56.0",
 		"pdf-lib": "1.17.1",
 		"rollup-plugin-visualizer": "7.3.0",
 		"solid-js": "2.0.4",
