@@ -3,8 +3,8 @@ import { defineRailway, github, postgres, preserve, project, service } from "rai
 export default defineRailway(() => {
 	const db = postgres("postgres");
 
-	const web = service("julehjerter", {
-		source: github("eigilnikolajsen/julehjerte", { branch: "main", checkSuites: false }),
+	const web = service("julehjerteflet", {
+		source: github("eigilnikolajsen/julehjerteflet", { branch: "main", checkSuites: false }),
 		build: "vpr build",
 		start: "./node_modules/.bin/varlock run -- ./node_modules/.bin/bun apps/server/src/server.ts",
 		replicas: { "europe-west4-drams3a": 1 },
@@ -16,5 +16,5 @@ export default defineRailway(() => {
 		},
 	});
 
-	return project("Julehjerter", { resources: [db, web], environments: ["production"] });
+	return project("Julehjerteflet", { resources: [db, web], environments: ["production"] });
 });
