@@ -31,7 +31,7 @@ const About: VoidComponent = () => (
 						<br />
 						Kildekoden er tilgængelig på{" "}
 						<a
-							href="https://eigilnikolajsen.dk/"
+							href="https://github.com/eigilnikolajsen/julehjerteflet"
 							target="_blank"
 							rel="noopener noreferrer"
 							class="text-white"
