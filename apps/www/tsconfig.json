@@ -1,0 +1,10 @@
+{
+	"extends": ["@julehjerte/tsconfig/tsconfig.json"],
+	"compilerOptions": {
+		"jsx": "preserve",
+		"jsxImportSource": "@solidjs/web",
+		"types": ["vite-plus/client"],
+		"paths": { "@/*": ["./src/*"] }
+	},
+	"exclude": ["dist", "node_modules"]
+}

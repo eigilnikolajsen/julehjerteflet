@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+@font-face {
+	font-family: "Strater";
+	src: url("/fonts/strater-variable.woff2") format("woff2");
+	font-weight: 100 900;
+	font-style: normal;
+	font-display: swap;
+}
+
+@theme {
+	--ease-in-sine: cubic-bezier(0.12, 0, 0.39, 0);
+	--ease-out-sine: cubic-bezier(0.61, 1, 0.88, 1);
+	--ease-in-out-sine: cubic-bezier(0.37, 0, 0.63, 1);
+	--ease-in-quad: cubic-bezier(0.11, 0, 0.5, 0);
+	--ease-out-quad: cubic-bezier(0.5, 1, 0.89, 1);
+	--ease-in-out-quad: cubic-bezier(0.45, 0, 0.55, 1);
+	--ease-in-cubic: cubic-bezier(0.32, 0, 0.67, 0);
+	--ease-out-cubic: cubic-bezier(0.33, 1, 0.68, 1);
+	--ease-in-out-cubic: cubic-bezier(0.65, 0, 0.35, 1);
+	--ease-in-quart: cubic-bezier(0.5, 0, 0.75, 0);
+	--ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+	--ease-in-out-quart: cubic-bezier(0.76, 0, 0.24, 1);
+	--ease-in-quint: cubic-bezier(0.64, 0, 0.78, 0);
+	--ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+	--ease-in-out-quint: cubic-bezier(0.83, 0, 0.17, 1);
+	--ease-in-expo: cubic-bezier(0.7, 0, 0.84, 0);
+	--ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+	--ease-in-out-expo: cubic-bezier(0.87, 0, 0.13, 1);
+	--ease-in-circ: cubic-bezier(0.55, 0, 1, 0.45);
+	--ease-out-circ: cubic-bezier(0, 0.55, 0.45, 1);
+	--ease-in-out-circ: cubic-bezier(0.85, 0, 0.15, 1);
+	--ease-in-back: cubic-bezier(0.36, 0, 0.66, -0.56);
+	--ease-out-back: cubic-bezier(0.34, 1.56, 0.64, 1);
+	--ease-in-out-back: cubic-bezier(0.68, -0.6, 0.32, 1.6);
+
+	--color-*: initial;
+	--color-black: #000000;
+	--color-white: #ffffff;
+	--color-dark-green: #142115;
+	--color-darker-green: #070f0a;
+	--color-light-green: #616a58;
+	--color-green-cta: #46ad19;
+	--color-blue-cta: #189cc4;
+	--color-red: #ff394d;
+
+	--font-sans: "Strater", sans-serif;
+	--font-mono: var(--font-sans);
+	--font-serif: var(--font-sans);
+
+	--default-font-variation-settings: "wght" 470;
+	--default-font-feature-settings: "ss07", "ss08", "cv01", "cv10";
+	--default-mono-font-variation-settings: var(--default-font-variation-settings);
+
+	--text-h1: 4.125rem;
+	--text-h1--line-height: 4.125rem;
+	--text-h1--letter-spacing: -0.05em;
+
+	--text-h2: 2.0625rem;
+	--text-h2--line-height: 2.0625rem;
+	--text-h2--letter-spacing: -0.04em;
+
+	--text-h3: 1.375rem;
+	--text-h3--line-height: 1.375rem;
+	--text-h3--letter-spacing: -0.03em;
+
+	--text-p: 0.875rem;
+	--text-p--line-height: 1rem;
+	--text-p--letter-spacing: -0.01em;
+
+	--text-small: 0.625rem;
+	--text-small--line-height: 0.75rem;
+	--text-small--letter-spacing: 0em;
+
+	--text-tiny: 0.515625rem;
+	--text-tiny--line-height: 0.515625rem;
+	--text-tiny--letter-spacing: 0em;
+
+	--animate-spin1: spinner 900ms linear infinite;
+	--animate-spin2: spinner 1100ms var(--ease-in-out-sine) infinite;
+}
+
+@keyframes spinner {
+	0% {
+		transform: rotate(0deg);
+	}
+	100% {
+		transform: rotate(360deg);
+	}
+}
+
+@utility no-interaction {
+	@apply pointer-events-none touch-none select-none;
+}
+@utility interaction {
+	@apply pointer-events-auto touch-auto select-auto;
+}
+
+@utility hide-scrollbar {
+	-ms-overflow-style: none; /* Internet Explorer 10+ */
+	scrollbar-width: none; /* Firefox, Safari 18.2+, Chromium 121+ */
+
+	&::-webkit-scrollbar {
+		display: none; /* Older Safari and Chromium */
+	}
+}
+
+@layer base {
+	html {
+		interpolate-size: allow-keywords;
+
+		@apply bg-dark-green text-dark-green;
+	}
+
+	.interactive-button {
+		@apply rounded-md border border-current/10 bg-current/10 px-2 py-1 transition-colors duration-100 ease-out-quart hover:bg-current/20 hover:duration-50 focus:outline-none focus-visible:border-current/50 focus-visible:bg-current/20 active:bg-current/30 disabled:no-interaction disabled:opacity-30;
+	}
+
+	.community-button {
+		@apply flex items-center gap-0.5 rounded-md bg-transparent px-2 py-2 text-white/70 transition-colors duration-100 ease-out-quart hover:bg-current/10 hover:text-white hover:duration-50 focus:outline-none focus-visible:bg-current/50 active:bg-current/20 disabled:no-interaction disabled:opacity-30;
+	}
+
+	[data-heart-selection] svg rect {
+		stroke: var(--color-white);
+		stroke-width: 32;
+		stroke-linejoin: round;
+	}
+	[data-heart-selection] svg path {
+		stroke: var(--color-white);
+		stroke-width: 64;
+		stroke-linejoin: round;
+	}
+}

@@ -1,0 +1,13 @@
+{
+	"$schema": "https://unpkg.com/knip@6/schema.json",
+	"ignoreDependencies": ["@julehjerte/tsconfig"],
+	"workspaces": {
+		".railway": { "entry": ["railway.ts"] },
+		"apps/www": {
+			"entry": ["src/global.css"],
+			"ignoreFiles": ["src/components/favicon.tsx"],
+			"ignoreDependencies": ["rollup-plugin-visualizer", "@solid-primitives/favicon"]
+		},
+		"apps/server": { "ignoreDependencies": ["@julehjerte/www"] }
+	}
+}

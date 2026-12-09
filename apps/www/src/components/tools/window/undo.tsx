@@ -1,0 +1,41 @@
+import type { VoidComponent } from "solid-js";
+
+import type { HeartInfo } from "@/lib/types";
+import { undo } from "@/lib/undo";
+import { isMac } from "@/lib/utils";
+
+import { MenuItem } from "../menu-item";
+
+const Undo: VoidComponent<HeartInfo> = (props) => (
+	<MenuItem
+		type="item"
+		title="Fortryd"
+		icon="arrow-back-up"
+		kbd={{
+			label: isMac() ? "⌘ Z" : "Ctrl Z",
+			pressed(event) {
+				if (
+					(isMac() &&
+						!event.shiftKey &&
+						!event.ctrlKey &&
+						event.metaKey &&
+						event.key.toUpperCase() === "Z") ||
+					(!isMac() &&
+						!event.shiftKey &&
+						event.ctrlKey &&
+						!event.metaKey &&
+						event.key.toUpperCase() === "Z")
+				) {
+					event.preventDefault();
+					return true;
+				}
+				return false;
+			},
+		}}
+		onClick={() => {
+			undo(props);
+		}}
+	/>
+);
+
+export { Undo };

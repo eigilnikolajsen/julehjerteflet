@@ -1,0 +1,57 @@
+packages:
+  - apps/*
+  - packages/*
+  - .railway
+
+allowBuilds:
+  "bun": true
+  "esbuild": true
+
+saveTypes: true
+autoDedupe: true
+lockfile:
+  includeResolutionSettings: true
+  format: v13
+
+catalog:
+  "@elysia/compress": 2.0.0-rc.1
+  "@elysia/cors": 2.0.0-rc.1
+  "@elysia/eden": 2.0.0-rc.1
+  "@elysia/jwt": 2.0.0-rc.0
+  "@elysia/static": 2.0.0-rc.0
+  "@types/bun": 1.4.5
+  "bun": 1.4.5
+  "elysia": 2.0.0-rc.7
+  "typescript": 7.1.0-beta
+  "valibot": 1.6.0
+  "varlock": 1.25.0
+  "vite-plus": 1.9.0
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.0
+
+permissions:
+  "@solidjs/web":
+    skills: true
+  solid-js:
+    skills: true
+  varlock:
+    skills: true
+
+skills:
+  dirs:
+    - .agents/skills
+
+overrides:
+  vite@*: "catalog:"
+  "@solidjs/signals": "2.0.4"
+
+minimumReleaseAgeExclude:
+  - "@voidzero-dev/vite-plus-core@8.4.0"
+  - "@voidzero-dev/vite-plus-darwin-arm64@1.9.0"
+  - "@voidzero-dev/vite-plus-darwin-x64@1.9.0"
+  - "@voidzero-dev/vite-plus-linux-arm64-gnu@1.9.0"
+  - "@voidzero-dev/vite-plus-linux-arm64-musl@1.9.0"
+  - "@voidzero-dev/vite-plus-linux-x64-gnu@1.9.0"
+  - "@voidzero-dev/vite-plus-linux-x64-musl@1.9.0"
+  - "@voidzero-dev/vite-plus-win32-arm64-msvc@1.9.0"
+  - "@voidzero-dev/vite-plus-win32-x64-msvc@1.9.0"
+  - vite-plus@1.9.0

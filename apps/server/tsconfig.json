@@ -1,0 +1,5 @@
+{
+	"extends": "@julehjerte/tsconfig/tsconfig.json",
+	"compilerOptions": { "types": ["bun"] },
+	"include": ["src/**/*.ts"]
+}

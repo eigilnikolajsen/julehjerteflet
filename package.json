@@ -1,0 +1,44 @@
+{
+	"name": "julehjerte",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"build": "APP_ENV=production vpr -r build",
+		"check": "vp check --fix",
+		"dev": "APP_ENV=development vpr -r --parallel dev",
+		"format": "vp fmt",
+		"generate:favicon": "vpr -r --cache generate:favicon",
+		"knip": "knip",
+		"load": "APP_ENV=development varlock load && vpr -r --parallel load",
+		"prepare": "vp config",
+		"preview": "vpr -r --parallel preview",
+		"start": "vpr -r --parallel start",
+		"test": "vpr -r --cache test"
+	},
+	"devDependencies": {
+		"eslint-plugin-solid": "0.20.1",
+		"knip": "6.53.0",
+		"varlock": "catalog:",
+		"vite-plus": "catalog:"
+	},
+	"devEngines": {
+		"packageManager": {
+			"name": "pnpm",
+			"version": "12.26.0",
+			"onFail": "download"
+		},
+		"runtime": [
+			{
+				"name": "node",
+				"version": "26.14.0",
+				"onFail": "download"
+			},
+			{
+				"name": "bun",
+				"version": "1.4.5",
+				"onFail": "download"
+			}
+		]
+	}
+}

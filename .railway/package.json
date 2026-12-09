@@ -1,0 +1,10 @@
+{
+	"name": "@julehjerte/railway",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"dependencies": {
+		"@julehjerte/tsconfig": "workspace:*",
+		"railway": "3.20.3"
+	}
+}

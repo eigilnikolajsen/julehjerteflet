@@ -1,0 +1,24 @@
+{
+	"name": "@julehjerte/server",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"build": "bun run ./src/build.ts",
+		"load": "varlock load",
+		"start": "../../node_modules/.bin/varlock run -- ../../node_modules/.bin/bun src/server.ts"
+	},
+	"dependencies": {
+		"@elysia/compress": "catalog:",
+		"@elysia/cors": "catalog:",
+		"@elysia/static": "catalog:",
+		"@julehjerte/api": "workspace:*",
+		"@julehjerte/tsconfig": "workspace:*",
+		"@julehjerte/www": "workspace:*",
+		"@types/bun": "catalog:",
+		"bun": "catalog:",
+		"elysia": "catalog:",
+		"typescript": "catalog:",
+		"varlock": "catalog:"
+	}
+}
