@@ -11,4 +11,4 @@ const app = api
 	.use(cors({ credentials: true, origin: ENV.DEV ? ENV.WWW_DEVELOPMENT_ORIGIN : undefined }))
 	.listen({ maxRequestBodySize: PUBLISH_BODY_LIMIT, port: ENV.API_PORT });
 
-console.log(`Dev server running on ${app.server?.url}`);
+console.log(`  ➜  Dev server running on ${app.server?.url}`);
