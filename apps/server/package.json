@@ -6,7 +6,7 @@
 	"scripts": {
 		"build": "bun src/build.ts",
 		"load": "varlock load",
-		"start": "bun src/server.ts"
+		"start": "./node_modules/.bin/varlock run -- ./node_modules/.bin/bun dist/server.js"
 	},
 	"dependencies": {
 		"@elysia/compress": "catalog:",
