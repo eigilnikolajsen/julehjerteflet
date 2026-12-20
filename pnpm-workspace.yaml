@@ -19,7 +19,6 @@ catalog:
   "@elysia/jwt": 2.0.0-rc.0
   "@elysia/static": 2.0.0-rc.0
   "@types/bun": 1.5.0
-  "bun": 1.5.0
   "elysia": 2.0.0-rc.7
   "typescript": 7.1.2
   "valibot": 1.6.0
