@@ -28,17 +28,10 @@
 			"version": "12.30.1",
 			"onFail": "download"
 		},
-		"runtime": [
-			{
-				"name": "node",
-				"version": "26.15.1",
-				"onFail": "download"
-			},
-			{
-				"name": "bun",
-				"version": "1.5.0",
-				"onFail": "download"
-			}
-		]
+		"runtime": {
+			"name": "node",
+			"version": "26.15.1",
+			"onFail": "download"
+		}
 	}
 }
