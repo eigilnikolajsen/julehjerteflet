@@ -19,4 +19,4 @@ const app = new Elysia()
 	.use(staticPlugin({ assets: publicDir, prefix: "/", alwaysStatic: true }))
 	.listen({ maxRequestBodySize: PUBLISH_BODY_LIMIT, port: ENV.API_PORT });
 
-console.log(`Listening on ${app.server?.url}`);
+export { app };

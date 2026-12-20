@@ -4,13 +4,13 @@
 	"private": true,
 	"type": "module",
 	"scripts": {
-		"build": "APP_ENV=production vpr -r build",
+		"build": "vpr -r build",
 		"check": "vp check --fix",
-		"dev": "APP_ENV=development vpr -r --parallel dev",
+		"dev": "vpr -r --parallel dev",
 		"format": "vp fmt",
 		"generate:favicon": "vpr -r --cache generate:favicon",
 		"knip": "knip",
-		"load": "APP_ENV=development varlock load && vpr -r --parallel load",
+		"load": "varlock load && vpr -r --parallel load",
 		"prepare": "vp config",
 		"preview": "vpr -r --parallel preview",
 		"start": "vpr -r --parallel start",
@@ -18,25 +18,25 @@
 	},
 	"devDependencies": {
 		"eslint-plugin-solid": "0.20.1",
-		"knip": "6.53.0",
+		"knip": "6.56.2",
 		"varlock": "catalog:",
 		"vite-plus": "catalog:"
 	},
 	"devEngines": {
 		"packageManager": {
 			"name": "pnpm",
-			"version": "12.28.0",
+			"version": "12.30.1",
 			"onFail": "download"
 		},
 		"runtime": [
 			{
 				"name": "node",
-				"version": "26.14.0",
+				"version": "26.15.1",
 				"onFail": "download"
 			},
 			{
 				"name": "bun",
-				"version": "1.4.5",
+				"version": "1.5.0",
 				"onFail": "download"
 			}
 		]
