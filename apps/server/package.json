@@ -4,9 +4,9 @@
 	"private": true,
 	"type": "module",
 	"scripts": {
-		"build": "bun run ./src/build.ts",
+		"build": "bun src/build.ts",
 		"load": "varlock load",
-		"start": "../../node_modules/.bin/varlock run -- ../../node_modules/.bin/bun src/server.ts"
+		"start": "./node_modules/.bin/varlock run -- bun dist/server.js"
 	},
 	"dependencies": {
 		"@elysia/compress": "catalog:",
@@ -16,7 +16,6 @@
 		"@julehjerte/tsconfig": "workspace:*",
 		"@julehjerte/www": "workspace:*",
 		"@types/bun": "catalog:",
-		"bun": "catalog:",
 		"elysia": "catalog:",
 		"typescript": "catalog:",
 		"varlock": "catalog:"

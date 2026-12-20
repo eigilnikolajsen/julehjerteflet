@@ -15,7 +15,7 @@ export default defineRailway(() => {
 	const julehjerteflet = service("julehjerteflet", {
 		source: github("eigilnikolajsen/julehjerteflet", { branch: "main", checkSuites: false }),
 		build: { buildCommand: "vpr build", buildEnvironment: "V3", builder: "RAILPACK" },
-		start: "./node_modules/.bin/varlock run -- ./node_modules/.bin/bun apps/server/src/server.ts",
+		start: "./node_modules/.bin/varlock run -- bun apps/server/dist/server.js",
 		replicas: { "europe-west4-drams3a": 1 },
 		domains: ["julehjerteflet.dk"],
 		networking: { privateNetworkEndpoint: "julehjerter" },
