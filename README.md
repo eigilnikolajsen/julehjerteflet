@@ -50,3 +50,5 @@ Open http://localhost:3535. The API listens on port 8080 and creates its tables 
 vp run build
 vp run start
 ```
+
+The website is served on http://localhost:3535 and the API on http://localhost:8080. On Railway they are separate services, defined in `.railway/railway.ts`: `julehjerteflet` publishes `apps/www/dist` as a static site, and `api` runs the AOT-compiled Elysia server from `apps/server`. `VITE_API_ORIGIN` is baked into the website build, so a changed API domain needs a website redeploy.

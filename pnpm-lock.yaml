@@ -191,7 +191,6 @@ snapshots:
 				"@elysia/cors": "2.0.0-rc.1",
 				"@elysia/eden": "2.0.0-rc.2",
 				"@elysia/jwt": "2.0.0-rc.0",
-				"@elysia/static": "2.0.0-rc.0",
 				"@types/bun": "1.5.0",
 				"elysia": "2.0.0-rc.10",
 				"typescript": "7.1.2",
@@ -228,10 +227,8 @@ snapshots:
 			"dependencies": {
 				"@elysia/compress": "catalog:",
 				"@elysia/cors": "catalog:",
-				"@elysia/static": "catalog:",
 				"@julehjerte/api": "workspace:*",
 				"@julehjerte/tsconfig": "workspace:*",
-				"@julehjerte/www": "workspace:*",
 				"@types/bun": "catalog:",
 				"elysia": "catalog:",
 				"typescript": "catalog:",
@@ -240,7 +237,6 @@ snapshots:
 		},
 
 		"apps/www": {
-			"name": "@julehjerte/www",
 			"dependencies": {
 				"@elysia/eden": "catalog:",
 				"@julehjerte/api": "workspace:*",
@@ -356,16 +352,6 @@ snapshots:
 			},
 			"dependencies": {
 				"jose": "6.3.1",
-			},
-		},
-
-		"@elysia/static@2.0.0-rc.0": {
-			"integrity": "sha512-GZf5M8q7HE9emzwtJF7rDEmg7b7du1cHTR3OR9r34s7ejsVg10bSj5QokjN+Pp7DhG0dBvVjnrx4aIqBVud11g==",
-			"peerDependencies": {
-				"elysia": {
-					"specifier": ">= 2.0.0-rc.0",
-					"version": "2.0.0-rc.10",
-				},
 			},
 		},
 

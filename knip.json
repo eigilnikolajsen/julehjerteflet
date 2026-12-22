@@ -8,6 +8,6 @@
 			"ignoreFiles": ["src/components/favicon.tsx"],
 			"ignoreDependencies": ["rollup-plugin-visualizer", "@solid-primitives/favicon"]
 		},
-		"apps/server": { "ignoreDependencies": ["@julehjerte/www"], "entry": ["src/server.ts"] }
+		"apps/server": { "entry": ["src/server.ts"] }
 	}
 }

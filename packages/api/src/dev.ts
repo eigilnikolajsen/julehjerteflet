@@ -8,7 +8,7 @@ import { ensureSchema } from "./db";
 await ensureSchema();
 
 const app = api
-	.use(cors({ credentials: true, origin: ENV.DEV ? ENV.WWW_DEVELOPMENT_ORIGIN : undefined }))
+	.use(cors({ credentials: true, origin: ENV.WWW_ORIGIN }))
 	.listen({ maxRequestBodySize: PUBLISH_BODY_LIMIT, port: ENV.API_PORT });
 
 console.log(`  ➜  Dev server running on ${app.server?.url}`);

@@ -7,4 +7,5 @@ export default defineConfig({
 	plugins: [solid(), tailwindcss()],
 	resolve: { tsconfigPaths: true },
 	server: { port: 3535, host: true },
+	preview: { port: 3535 },
 });

@@ -17,7 +17,6 @@ catalog:
   "@elysia/cors": 2.0.0-rc.1
   "@elysia/eden": 2.0.0-rc.2
   "@elysia/jwt": 2.0.0-rc.0
-  "@elysia/static": 2.0.0-rc.0
   "@types/bun": 1.5.0
   "elysia": 2.0.0-rc.10
   "typescript": 7.1.2

@@ -11,10 +11,8 @@
 	"dependencies": {
 		"@elysia/compress": "catalog:",
 		"@elysia/cors": "catalog:",
-		"@elysia/static": "catalog:",
 		"@julehjerte/api": "workspace:*",
 		"@julehjerte/tsconfig": "workspace:*",
-		"@julehjerte/www": "workspace:*",
 		"@types/bun": "catalog:",
 		"elysia": "catalog:",
 		"typescript": "catalog:",
